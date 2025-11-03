@@ -1,4 +1,4 @@
-import { Box, Card, CardContent, Typography, Grid } from "@mui/material";
+import { Box, Card, CardContent, Typography } from "@mui/material";
 import CodeIcon from "@mui/icons-material/Code";
 import BrushIcon from "@mui/icons-material/Brush";
 import RocketLaunchIcon from "@mui/icons-material/RocketLaunch";
@@ -60,7 +60,7 @@ function About() {
 
       }
         ,gap:'8px',padding:'3px'}}>
-        {skills.map((skill, index) => (
+        {skills.map((skill) => (
           
             <Card
               sx={{
