@@ -18,7 +18,7 @@ export default function Navbar() {
   };
 
   const links = [
-    { name: "Projects", path: "/projects" },
+    { name: "Projects", path: "/" },
     { name: "About Me", path: "/about" },
     { name: "Experience", path: "/experience" },
     { name: "Contact", path: "/contact" },
@@ -70,7 +70,7 @@ export default function Navbar() {
           <Link
             key={item.name}
             to={item.path}
-            style={navLinkStyle}
+            style={{ ...navLinkStyle, position: undefined }}
             className="nav-link"
           >
             {item.name}
@@ -80,14 +80,16 @@ export default function Navbar() {
       </div>
       <Button
   variant="contained"
+  href="https://drive.google.com/file/d/1DLfhwMdZlbSlTzZ06tAqR5zdvy-_QxlG/view?usp=drivesdk"
   sx={{
     background: "linear-gradient(90deg, #2563eb, #7c3aed)",
     color: "white",
     fontWeight: 600,
     borderRadius: "8px",
     textTransform: "none",
-    px: 3,
-    py: 1.2,
+    px: { xs: 2, sm: 3 }, // smaller padding on mobile
+    py: { xs: 0.8, sm: 1.2 },
+    fontSize: { xs: "13px", sm: "15px" }, // smaller text on mobile
     boxShadow: "0 4px 10px rgba(124,58,237,0.3)",
     transition: "all 0.3s ease",
     "&:hover": {
@@ -97,7 +99,7 @@ export default function Navbar() {
     },
   }}
 >
-  Hire Me
+  Download CV
 </Button>
       {/* Mobile Menu Icon */}
       <IconButton
@@ -143,7 +145,7 @@ export default function Navbar() {
               to={item.path}
               onClick={handleDrawerToggle}
               style={{
-                ...navLinkStyle,
+                ...navLinkStyle,position:undefined,
                 color: "#1e293b",
               }}
             >
