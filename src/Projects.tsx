@@ -1,5 +1,5 @@
 
-import { Box, Typography, Card, CardContent, Avatar, Grid, Chip, Stack, CardMedia } from "@mui/material";
+import { Box, Typography, Card, CardContent, Avatar, Chip, Stack, CardMedia } from "@mui/material";
 import Navbar from "./Home";
 
 function Projects() {
@@ -183,7 +183,7 @@ function Projects() {
             flexWrap: "nowrap",
           }}
         >
-          {projects.map((project, index) => (
+          {projects.map((project) => (
          
               <Card
                 sx={{
